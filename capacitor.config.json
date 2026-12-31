@@ -1,0 +1,6 @@
+{
+  "appId": "ua.tck.prospect",
+  "appName": "TCK Prospect",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
